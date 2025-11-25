@@ -98,7 +98,7 @@ class _HomePageState extends State<HomePage> {
 
                       
                   
-                      if (temp >=30) ...[ 
+                      if (temp >=25) ...[ 
                         Icon(Icons.sunny, color: Colors.amber, size: 140.sp,),
                         ]
                       else Icon(Icons.cloud, color: Colors.grey, size: 140.sp,),
